@@ -2,7 +2,7 @@
 
 A deep learning system for detecting and segmenting potholes in road images using **Mask R-CNN** (ResNet-50 FPN backbone) with a professional **Gradio** web interface.
 
-> **University Final Project** — Built in under 24 hours as a rapid prototype.
+> **Artificial Intelligence Final Project**.
 
 ---
 
